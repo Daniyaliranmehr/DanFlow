@@ -10,8 +10,8 @@ site_author: DanFlow Contributors
 
 # Repository information enables the GitHub source icon in the header.
 repo_name: Daniyaliranmehr/DanFlow
-repo_url: https://daniyaliranmehr.github.io/DanFlow/
-edit_uri: edit/master/docs/
+repo_url: https://github.com/Daniyaliranmehr/DanFlow
+edit_uri: edit/main/docs/
 
 # Set site_url when the documentation is deployed publicly.
 # Example for a GitHub Pages project site:
