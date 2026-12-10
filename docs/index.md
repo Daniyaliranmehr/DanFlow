@@ -186,3 +186,43 @@ DanFlow documentation follows four levels:
 
 
 Each section has a separate purpose so that concepts, practical workflows, and API reference material remain clearly separated.
+
+<section id="team" class="team-section">
+
+<h2>Meet the Team</h2>
+
+<p class="team-description">
+  The people behind DanFlow, working together to build
+  a simple and extensible deep learning library.
+</p>
+
+<div class="team-grid">
+
+  <div class="team-card">
+    <img
+      src="assets/images/team/daniyal-iranmehr.jpg"
+      alt="Daniyal Iranmehr"
+      class="team-avatar"
+    >
+    <h3>Daniyal Iranmehr</h3>
+    <p class="team-role">Core Developer</p>
+    <a href="https://github.com/Daniyaliranmehr" target="_blank" rel="noopener noreferrer">
+      GitHub Profile
+    </a>
+  </div>
+
+  <div class="team-card">
+    <img
+      src="assets/images/team/amin-amini.jpg"
+      alt="Amin Amini"
+      class="team-avatar"
+    >
+    <h3>Amin Amini</h3>
+    <p class="team-role">Documentation</p>
+    <a href="https://github.com/aminaminimh" target="_blank" rel="noopener noreferrer">
+      GitHub Profile
+    </a>
+  </div>
+
+</div>
+</section>

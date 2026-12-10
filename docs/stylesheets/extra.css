@@ -57,3 +57,77 @@
     margin-right: 0.35rem;
   }
 }
+
+
+
+/* Team Section */
+
+.team-section {
+  margin-top: 4rem;
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.team-description {
+  max-width: 650px;
+  margin: 0 auto 2.5rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 260px));
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.team-card {
+  padding: 1.8rem 1rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 14px;
+  background: var(--md-default-bg-color);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+
+.team-avatar {
+  display: block;
+  width: 140px !important;
+  height: 140px !important;
+  min-width: 140px;
+  max-width: none !important;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  flex-shrink: 0;
+}
+
+
+.team-card h3 {
+  margin: 0.5rem 0;
+}
+
+.team-role {
+  color: var(--md-default-fg-color--light);
+  font-size: 0.85rem;
+  min-height: 2.5rem;
+}
+
+.team-card a {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .team-grid {
+    grid-template-columns: minmax(0, 280px);
+  }
+}
